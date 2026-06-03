@@ -1,0 +1,6 @@
+## How to Run the Application
+
+1. Open the Console_UserRegs folder.
+2. Double-click the application executable file UserRegistrationSystem.exe (.exe).
+3. The console application will start.
+4. Follow the menu options to register, login, view users, or exit.
